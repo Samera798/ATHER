@@ -7,6 +7,72 @@
   const MARKET_SAMPLE_URL = 'https://samera798.github.io/ather-market/';
   const THEME_STORAGE_KEY = 'atharThemeMode';
 
+  const SAMPLES_LIST = [
+    {
+      id: 'menu-qr',
+      dept: 'web',
+      badge: 'ATHAR WEB • منيو QR',
+      title: 'أثر كافيه — منيو QR تفاعلي',
+      desc: 'منيو رقمي سريع على الموبايل مع تصفية الأقسام وإرسال الطلب مباشرة إلى واتساب.',
+      url: MENU_SAMPLE_URL,
+      serviceValue: 'ATHAR WEB — تصميم وتطوير المواقع الإلكترونية'
+    },
+    {
+      id: 'gym-site',
+      dept: 'web',
+      badge: 'ATHAR WEB • موقع ويب',
+      title: 'Grove street 69 — موقع جيم',
+      desc: 'موقع تفاعلي لعرض الخدمات والباقات والاشتراكات والتواصل المباشر.',
+      url: GYM_SAMPLE_URL,
+      serviceValue: 'ATHAR WEB — تصميم وتطوير المواقع الإلكترونية'
+    },
+    {
+      id: 'play-quiz',
+      dept: 'play',
+      badge: 'ATHAR PLAY • لعبة تفاعلية',
+      title: 'تحدي أثر السريع',
+      desc: 'لعبة أسئلة تفاعلية سريعة بعدّاد نقاط وتصميم متجاوب لمختلف الشاشات.',
+      url: QUIZ_SAMPLE_URL,
+      serviceValue: 'ATHAR PLAY — تصميم الألعاب والتجارب التفاعلية'
+    },
+    {
+      id: 'ai-bot',
+      dept: 'ai',
+      badge: 'ATHAR AI • شات مفتوح',
+      title: 'مساعد أثر الذكي — شات تفاعلي',
+      desc: 'شات تفاعلي مفتوح يرد على استفسارات الزوار ويوجههم للتواصل المباشر عبر واتساب.',
+      url: AI_BOT_SAMPLE_URL,
+      serviceValue: 'ATHAR AI — المساعدون الأذكياء وحلول الذكاء الاصطناعي'
+    },
+    {
+      id: 'market-store',
+      dept: 'market',
+      badge: 'ATHAR MARKET • متجر رقمي',
+      title: 'متجر أثر الرقمي',
+      desc: 'معاينة وعرض المنتجات والقوالب الرقمية من ATHAR مع طلب مباشر عبر واتساب.',
+      url: MARKET_SAMPLE_URL,
+      serviceValue: 'ATHAR MARKET — المتجر والمنتجات الرقمية'
+    },
+    {
+      id: 'ai-restore',
+      dept: 'ai',
+      badge: 'ATHAR AI • ترميم صور',
+      title: 'ترميم وتحسين الصور القديمة (قبل وبعد)',
+      desc: 'مقارنة بصرية توضح استعادة التفاصيل وتحسين وضوح الصور القديمة بالذكاء الاصطناعي.',
+      image: 'restore-sample.jpg',
+      serviceValue: 'ATHAR AI — المساعدون الأذكياء وحلول الذكاء الاصطناعي'
+    },
+    {
+      id: 'pizza-ad',
+      dept: 'design',
+      badge: 'ATHAR DESIGN • إعلان',
+      title: 'بوستر إعلان بيتزا بريميوم تيست',
+      desc: 'تصميم إعلاني مخصص لمنصات التواصل الاجتماعي لإبراز المنتج ودعوة الجمهور للطلب.',
+      image: 'pizza-ad.jpg',
+      serviceValue: 'ATHAR DESIGN — التصميم الجرافيكي والإعلانات'
+    }
+  ];
+
   const DEPARTMENTS = {
     design: {
       key: 'design',
@@ -14,73 +80,49 @@
       arTitle: 'التصميم الجرافيكي والإعلانات',
       screenHeadline: 'Visuals that <span class="text-purple-300">command attention</span>',
       screenCaption: 'ATHAR DESIGN — تصميم جرافيكي وهويات بصرية وإعلانات رقمية',
-      desc: 'تصميم هويات بصرية، بوسترات إعلانية (مثل بوستر البيتزا)، ومحتوى بصري احترافي يبرز شخصية مشروعك في الثيم الفاتح والداكن.',
-      sampleUrl: '',
-      keywords: ['design', 'تصميم', 'جرافيك', 'إعلانات', 'هوية', 'brand', 'بيتزا'],
+      desc: 'تصميم هويات بصرية، بوسترات إعلانية (مثل بوستر البيتزا)، ومحتوى بصري احترافي يبرز شخصية مشروعك.',
+      sampleUrl: '#gallery',
+      sampleBtnText: 'استعرض تصاميم ATHAR DESIGN',
     },
     play: {
       key: 'play',
       enTitle: 'ATHAR PLAY',
       arTitle: 'تصميم الألعاب والتجارب التفاعلية',
       screenHeadline: 'Playful worlds <span class="text-purple-300">built to engage</span>',
-      screenCaption: `ATHAR PLAY — تحدي أثر السريع (${QUIZ_SAMPLE_URL})`,
-      desc: `ابتكار ألعاب وتجارب تفاعلية ممتعة وسريعة الاستجابة مثل لعبة تحدي أثر السريع (${QUIZ_SAMPLE_URL}).`,
+      screenCaption: 'ATHAR PLAY — تحدي أثر السريع',
+      desc: 'ابتكار ألعاب وتجارب تفاعلية ممتعة وسريعة الاستجابة مثل لعبة تحدي أثر السريع.',
       sampleUrl: QUIZ_SAMPLE_URL,
-      keywords: ['play', 'ألعاب', 'تفاعلية', 'games', 'interactive', 'quiz', 'تحدي'],
+      sampleBtnText: 'جرّب لعبة تحدي أثر السريع 🎮',
     },
     ai: {
       key: 'ai',
       enTitle: 'ATHAR AI',
       arTitle: 'المساعدون الأذكياء وحلول الذكاء الاصطناعي',
       screenHeadline: 'Intelligence that <span class="text-purple-300">scales with you</span>',
-      screenCaption: `ATHAR AI — مساعد أثر الذكي (${AI_BOT_SAMPLE_URL}) وترميم الصور`,
-      desc: `تطوير مساعدين أذكياء عبر شات تفاعلي مفتوح (${AI_BOT_SAMPLE_URL}) وخدمات ترميم وتحسين الصور القديمة بالذكاء الاصطناعي.`,
+      screenCaption: 'ATHAR AI — مساعد أثر الذكي وترميم الصور',
+      desc: 'تطوير مساعدين أذكياء عبر شات تفاعلي مفتوح وخدمات ترميم وتحسين الصور القديمة بالذكاء الاصطناعي.',
       sampleUrl: AI_BOT_SAMPLE_URL,
-      keywords: ['ai', 'ذكاء اصطناعي', 'مساعدون', 'بوت', 'شات', 'ترميم', 'automation'],
+      sampleBtnText: 'جرّب شات ATHAR AI 🤖',
     },
     market: {
       key: 'market',
       enTitle: 'ATHAR MARKET',
       arTitle: 'المتجر والمنتجات الرقمية',
       screenHeadline: 'Digital assets <span class="text-purple-300">ready to launch</span>',
-      screenCaption: `ATHAR MARKET — المتجر والمنتجات الرقمية (${MARKET_SAMPLE_URL})`,
-      desc: `توفير منتجات وقوالب وحلول رقمية جاهزة عبر متجر أثر الرقمي (${MARKET_SAMPLE_URL}) لإطلاق مشروعك بسرعة.`,
+      screenCaption: 'ATHAR MARKET — المتجر والمنتجات الرقمية',
+      desc: 'توفير منتجات وقوالب وحلول رقمية جاهزة عبر متجر أثر الرقمي لإطلاق مشروعك بسرعة.',
       sampleUrl: MARKET_SAMPLE_URL,
-      keywords: ['market', 'متجر', 'منتجات رقمية', 'store', 'digital products'],
+      sampleBtnText: 'افتح متجر ATHAR MARKET 🛍️',
     },
     web: {
       key: 'web',
       enTitle: 'ATHAR WEB',
       arTitle: 'تصميم وتطوير المواقع الإلكترونية ومنيو QR',
       screenHeadline: 'Digital that <span class="text-purple-300">moves deeper</span>',
-      screenCaption: `ATHAR WEB — موقع الجيم Grove street 69 ومنيو QR (${MENU_SAMPLE_URL})`,
-      desc: `تصميم وتطوير مواقع إلكترونية مثل موقع الجيم Grove street 69 (${GYM_SAMPLE_URL}) ومنيو QR التفاعلي (${MENU_SAMPLE_URL}).`,
-      sampleUrl: GYM_SAMPLE_URL,
-      keywords: ['web', 'مواقع', 'برمجة', 'جيم', 'gym', 'grove street 69', 'منيو', 'qr', 'menu', 'website'],
-    },
-  };
-
-  const LEGAL_CONTENT = {
-    privacy: {
-      title: 'سياسة الخصوصية — ATHAR (أثر)',
-      paragraphs: [
-        'نحترم خصوصية بياناتك في ATHAR (أثر) و ATHER Coding؛ تُستخدم البيانات المدخلة في طلبات الخدمات لتجهيز ملخص الطلب وإرساله عبر واتساب فقط.',
-        'قنوات التواصل الرسمية المعتمدة هي واتساب (01106257996)، فيسبوك (ATHER Coding)، وإنستغرام (@ather.coding).',
-      ],
-    },
-    terms: {
-      title: 'شروط الخدمة — ATHAR (أثر)',
-      paragraphs: [
-        'يبدأ تنفيذ أي مشروع بعد الاتفاق الواضح على النطاق والمدة والتسليمات عبر التواصل المباشر.',
-        `تُعد العينات المنشورة مثل موقع الجيم Grove street 69 (${GYM_SAMPLE_URL}) ومنيو QR (${MENU_SAMPLE_URL}) ولعبة تحدي أثر (${QUIZ_SAMPLE_URL}) وشات ATHAR AI (${AI_BOT_SAMPLE_URL}) ومتجر ATHAR MARKET (${MARKET_SAMPLE_URL}) نماذج توضيحية لأعمالنا.`,
-      ],
-    },
-    faq: {
-      title: 'الأسئلة الشائعة — FAQ',
-      paragraphs: [
-        'كيف يتم تأكيد طلب الخدمة؟ عند تعبئة نموذج الطلب والضغط على تأكيد الطلب يتم فتح واتساب مباشرة على 01106257996 برسالة جاهزة.',
-        'هل يمكن التبديل بين الوضع الفاتح والداكن؟ نعم، يمكنك التبديل بين الوضع الفاتح والداكن في أي وقت من زر تبديل الثيم في الشريط العلوي.',
-      ],
+      screenCaption: 'ATHAR WEB — موقع الجيم Grove street 69 ومنيو QR التفاعلي',
+      desc: 'تصميم وتطوير مواقع إلكترونية مثل موقع الجيم Grove street 69 ومنيو QR التفاعلي للكافيهات والمطاعم.',
+      sampleUrl: MENU_SAMPLE_URL,
+      sampleBtnText: 'جرّب منيو QR التفاعلي 📱',
     },
   };
 
@@ -103,38 +145,23 @@
 
   function applyTheme(mode) {
     const isDark = mode === 'dark';
-    const htmlEl = document.documentElement;
-    if (isDark) {
-      htmlEl.classList.add('dark');
-    } else {
-      htmlEl.classList.remove('dark');
-    }
+    document.documentElement.classList.toggle('dark', isDark);
     try {
       localStorage.setItem(THEME_STORAGE_KEY, mode);
-    } catch (err) {
-      // Ignore storage restrictions
-    }
+    } catch (err) {}
 
     const themeIcon = document.getElementById('themeIcon');
     const themeLabel = document.getElementById('themeLabel');
-    if (themeIcon) {
-      themeIcon.textContent = isDark ? '☀️' : '🌙';
-    }
-    if (themeLabel) {
-      themeLabel.textContent = isDark ? 'فاتح / Light' : 'داكن / Dark';
-    }
+    if (themeIcon) themeIcon.textContent = isDark ? '☀️' : '🌙';
+    if (themeLabel) themeLabel.textContent = isDark ? 'فاتح / Light' : 'داكن / Dark';
   }
 
   function initTheme() {
     let savedTheme = 'dark';
     try {
       const stored = localStorage.getItem(THEME_STORAGE_KEY);
-      if (stored === 'light' || stored === 'dark') {
-        savedTheme = stored;
-      }
-    } catch (err) {
-      savedTheme = 'dark';
-    }
+      if (stored === 'light' || stored === 'dark') savedTheme = stored;
+    } catch (err) {}
     applyTheme(savedTheme);
   }
 
@@ -154,6 +181,77 @@
     window.open(url, '_blank', 'noopener,noreferrer');
   }
 
+  function renderAllSamples(filterDept = 'all') {
+    const container = document.getElementById('allSamplesGrid');
+    if (!container) return;
+
+    const list = filterDept === 'all'
+      ? SAMPLES_LIST
+      : SAMPLES_LIST.filter((item) => item.dept === filterDept);
+
+    container.innerHTML = list.map((item) => {
+      const mediaContent = item.image
+        ? `<img src="${item.image}" alt="${item.title}" class="h-44 w-full object-cover" />`
+        : `<div class="flex h-44 w-full flex-col items-center justify-center bg-gradient-to-br from-purple-900/70 via-slate-900 to-teal-900/50 p-4 text-center">
+             <span class="rounded-full border border-teal-400/40 bg-teal-400/10 px-3 py-1 text-[11px] font-bold text-teal-300">${item.badge}</span>
+             <h4 class="mt-2 font-arabic text-base font-extrabold text-white">${item.title}</h4>
+           </div>`;
+
+      const primaryAction = item.url
+        ? `<a href="${item.url}" target="_blank" rel="noopener noreferrer" class="flex-1 rounded-xl bg-gradient-to-r from-purple-600 to-teal-500 px-3 py-2 text-center font-arabic text-xs font-extrabold text-white transition hover:opacity-90">معاينة مباشرة ↗</a>`
+        : `<button type="button" data-preview-img="${item.image}" data-preview-title="${item.title}" data-preview-desc="${item.desc}" class="sample-img-btn flex-1 rounded-xl bg-gradient-to-r from-purple-600 to-teal-500 px-3 py-2 text-center font-arabic text-xs font-extrabold text-white transition hover:opacity-90">عرض الصورة 🔍</button>`;
+
+      return `
+        <article class="dept-card flex flex-col justify-between overflow-hidden rounded-2xl border border-white/10">
+          <div>
+            ${mediaContent}
+            <div class="p-4" dir="rtl">
+              <div class="text-[11px] font-bold text-teal-400">${item.badge}</div>
+              <h3 class="theme-surface-text mt-1 font-arabic text-sm font-extrabold text-white">${item.title}</h3>
+              <p class="theme-sub-text mt-1.5 font-arabic text-xs leading-relaxed text-purple-100/80">${item.desc}</p>
+            </div>
+          </div>
+          <div class="flex gap-2 px-4 pb-4" dir="rtl">
+            ${primaryAction}
+            <button type="button" data-sample-title="${item.title}" data-sample-service="${item.serviceValue}" class="sample-order-btn rounded-xl border border-white/15 px-3 py-2 font-arabic text-xs font-bold transition hover:border-teal-400">اطلب مثلها</button>
+          </div>
+        </article>
+      `;
+    }).join('');
+
+    container.querySelectorAll('.sample-order-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const title = btn.getAttribute('data-sample-title') || '';
+        const service = btn.getAttribute('data-sample-service') || 'ATHAR WEB';
+        const orderSelect = document.getElementById('orderServiceSelect');
+        const notesInput = document.getElementById('orderNotes');
+        if (orderSelect) orderSelect.value = service;
+        if (notesInput) notesInput.value = `أريد طلب مشروع مشابه لعينة: ${title}`;
+        document.getElementById('order-section')?.scrollIntoView({ behavior: 'smooth' });
+        showToast(`تم اختيار "${title}" في نموذج الطلب`);
+      });
+    });
+
+    container.querySelectorAll('.sample-img-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const galleryModal = document.getElementById('galleryModal');
+        const titleEl = document.getElementById('galleryModalTitle');
+        const capEl = document.getElementById('galleryModalCaption');
+        const imgEl = document.getElementById('galleryModalImg');
+        if (titleEl) titleEl.textContent = btn.getAttribute('data-preview-title') || '';
+        if (capEl) capEl.textContent = btn.getAttribute('data-preview-desc') || '';
+        if (imgEl) {
+          imgEl.src = btn.getAttribute('data-preview-img') || '';
+          imgEl.classList.remove('hidden');
+        }
+        if (galleryModal) {
+          galleryModal.classList.remove('hidden');
+          galleryModal.classList.add('flex');
+        }
+      });
+    });
+  }
+
   function setActiveDepartment(deptKey, shouldScroll = false) {
     const dept = DEPARTMENTS[deptKey] || DEPARTMENTS.web;
     activeDeptKey = dept.key;
@@ -166,28 +264,36 @@
     const spotTitle = document.getElementById('spotlightTitle');
     const spotArTitle = document.getElementById('spotlightArabicTitle');
     const spotDesc = document.getElementById('spotlightDesc');
+    const spotSampleLink = document.getElementById('spotlightSampleLink');
+
     if (spotTitle) spotTitle.textContent = dept.enTitle;
     if (spotArTitle) spotArTitle.textContent = `— ${dept.arTitle}`;
     if (spotDesc) spotDesc.textContent = dept.desc;
+    if (spotSampleLink) {
+      spotSampleLink.href = dept.sampleUrl;
+      spotSampleLink.textContent = dept.sampleBtnText;
+      if (dept.sampleUrl.startsWith('http')) {
+        spotSampleLink.setAttribute('target', '_blank');
+        spotSampleLink.setAttribute('rel', 'noopener noreferrer');
+      } else {
+        spotSampleLink.removeAttribute('target');
+      }
+    }
 
     const orderSelect = document.getElementById('orderServiceSelect');
     if (orderSelect) {
       const matchingOption = Array.from(orderSelect.options).find((opt) =>
         opt.value.startsWith(dept.enTitle)
       );
-      if (matchingOption) {
-        orderSelect.value = matchingOption.value;
-      }
+      if (matchingOption) orderSelect.value = matchingOption.value;
     }
 
     document.querySelectorAll('.hero-dept-pill').forEach((pill) => {
-      const isMatch = pill.getAttribute('data-dept') === dept.key;
-      pill.classList.toggle('screen-pill-active', isMatch);
+      pill.classList.toggle('screen-pill-active', pill.getAttribute('data-dept') === dept.key);
     });
 
     document.querySelectorAll('.screen-tab-btn').forEach((btn) => {
-      const isMatch = btn.getAttribute('data-screen-tab') === dept.key;
-      btn.classList.toggle('screen-pill-active', isMatch);
+      btn.classList.toggle('screen-pill-active', btn.getAttribute('data-screen-tab') === dept.key);
     });
 
     if (shouldScroll) {
@@ -195,153 +301,28 @@
     }
   }
 
-  function toggleLanguage() {
-    currentLang = currentLang === 'en' ? 'ar' : 'en';
-    const htmlEl = document.documentElement;
-    const editorialBlock = document.getElementById('editorialBilingualBlock');
-
-    if (currentLang === 'ar') {
-      htmlEl.setAttribute('lang', 'ar');
-      htmlEl.setAttribute('dir', 'rtl');
-      if (editorialBlock) {
-        editorialBlock.setAttribute('dir', 'rtl');
-        editorialBlock.classList.remove('border-l-2', 'pl-4');
-        editorialBlock.classList.add('border-r-2', 'pr-4');
-      }
-      showToast('تم التبديل إلى الواجهة العربية (RTL)');
-    } else {
-      htmlEl.setAttribute('lang', 'en');
-      htmlEl.setAttribute('dir', 'ltr');
-      if (editorialBlock) {
-        editorialBlock.setAttribute('dir', 'rtl');
-        editorialBlock.classList.remove('border-r-2', 'pr-4');
-        editorialBlock.classList.add('border-l-2', 'pl-4');
-      }
-      showToast('Switched to English Layout (LTR)');
-    }
-  }
-
-  function openModal(modalEl) {
-    if (!modalEl) return;
-    modalEl.classList.remove('hidden');
-    modalEl.classList.add('flex');
-  }
-
-  function closeModal(modalEl) {
-    if (!modalEl) return;
-    modalEl.classList.add('hidden');
-    modalEl.classList.remove('flex');
-  }
-
-  function renderSearchResults(query) {
-    const resultsContainer = document.getElementById('searchResults');
-    if (!resultsContainer) return;
-    const q = (query || '').trim().toLowerCase();
-
-    const items = [
-      ...Object.values(DEPARTMENTS).map((d) => ({
-        title: `${d.enTitle} — ${d.arTitle}`,
-        subtitle: d.desc,
-        action: () => {
-          setActiveDepartment(d.key, true);
-          closeModal(document.getElementById('searchModal'));
-        },
-      })),
-      {
-        title: 'Grove street 69 — عينة موقع الجيم (ATHAR WEB)',
-        subtitle: GYM_SAMPLE_URL,
-        action: () => {
-          closeModal(document.getElementById('searchModal'));
-          document.getElementById('gallery')?.scrollIntoView({ behavior: 'smooth' });
-        },
-      },
-      {
-        title: 'أثر كافيه — منيو QR تفاعلي (ATHAR WEB)',
-        subtitle: MENU_SAMPLE_URL,
-        action: () => {
-          closeModal(document.getElementById('searchModal'));
-          window.open(MENU_SAMPLE_URL, '_blank', 'noopener,noreferrer');
-        },
-      },
-      {
-        title: 'تحدي أثر السريع — لعبة تفاعلية (ATHAR PLAY)',
-        subtitle: QUIZ_SAMPLE_URL,
-        action: () => {
-          closeModal(document.getElementById('searchModal'));
-          window.open(QUIZ_SAMPLE_URL, '_blank', 'noopener,noreferrer');
-        },
-      },
-      {
-        title: 'مساعد أثر الذكي — شات تفاعلي (ATHAR AI)',
-        subtitle: AI_BOT_SAMPLE_URL,
-        action: () => {
-          closeModal(document.getElementById('searchModal'));
-          window.open(AI_BOT_SAMPLE_URL, '_blank', 'noopener,noreferrer');
-        },
-      },
-      {
-        title: 'متجر أثر الرقمي — منتجات رقمية (ATHAR MARKET)',
-        subtitle: MARKET_SAMPLE_URL,
-        action: () => {
-          closeModal(document.getElementById('searchModal'));
-          window.open(MARKET_SAMPLE_URL, '_blank', 'noopener,noreferrer');
-        },
-      },
-    ];
-
-    const filtered = q
-      ? items.filter(
-          (item) =>
-            item.title.toLowerCase().includes(q) || item.subtitle.toLowerCase().includes(q)
-        )
-      : items;
-
-    resultsContainer.innerHTML = '';
-    if (!filtered.length) {
-      resultsContainer.innerHTML =
-        '<p class="py-4 text-center font-arabic text-xs opacity-75">لا توجد نتائج مطابقة لبحثك.</p>';
-      return;
-    }
-
-    filtered.forEach((item) => {
-      const btn = document.createElement('button');
-      btn.type = 'button';
-      btn.className =
-        'theme-panel-soft block w-full rounded-xl border p-3 text-right transition hover:border-purple-400';
-      btn.dir = 'rtl';
-      btn.innerHTML = `
-        <div class="theme-surface-text font-arabic text-xs font-extrabold">${item.title}</div>
-        <div class="theme-sub-text mt-0.5 font-arabic text-[11px] opacity-85">${item.subtitle}</div>
-      `;
-      btn.addEventListener('click', item.action);
-      resultsContainer.appendChild(btn);
-    });
-  }
-
   function bindEvents() {
     document.getElementById('themeToggleBtn')?.addEventListener('click', () => {
-      const isCurrentlyDark = document.documentElement.classList.contains('dark');
-      const nextMode = isCurrentlyDark ? 'light' : 'dark';
+      const nextMode = document.documentElement.classList.contains('dark') ? 'light' : 'dark';
       applyTheme(nextMode);
-      showToast(nextMode === 'light' ? 'تم تفعيل الوضع الفاتح (Light Mode)' : 'تم تفعيل الوضع الداكن (Dark Mode)');
+      showToast(nextMode === 'light' ? 'تم تفعيل الوضع الفاتح' : 'تم تفعيل الوضع الداكن');
     });
 
-    document.getElementById('langToggleBtn')?.addEventListener('click', toggleLanguage);
+    document.querySelectorAll('.sample-filter-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.sample-filter-btn').forEach((b) =>
+          b.classList.remove('bg-purple-600', 'text-white')
+        );
+        btn.classList.add('bg-purple-600', 'text-white');
+        renderAllSamples(btn.getAttribute('data-filter') || 'all');
+      });
+    });
 
     document.querySelectorAll('[data-dept]').forEach((el) => {
       el.addEventListener('click', (e) => {
         e.stopPropagation();
         const deptKey = el.getAttribute('data-dept');
-        if (deptKey) {
-          setActiveDepartment(deptKey, el.classList.contains('dept-card'));
-        }
-      });
-      el.addEventListener('keydown', (e) => {
-        if (e.key === 'Enter' || e.key === ' ') {
-          e.preventDefault();
-          const deptKey = el.getAttribute('data-dept');
-          if (deptKey) setActiveDepartment(deptKey, true);
-        }
+        if (deptKey) setActiveDepartment(deptKey, el.classList.contains('dept-card'));
       });
     });
 
@@ -353,15 +334,6 @@
       });
     });
 
-    document.getElementById('screenConnectBtn')?.addEventListener('click', (e) => {
-      e.stopPropagation();
-      document.getElementById('order-section')?.scrollIntoView({ behavior: 'smooth' });
-    });
-
-    document.getElementById('getStartedNavBtn')?.addEventListener('click', () => {
-      document.getElementById('order-section')?.scrollIntoView({ behavior: 'smooth' });
-    });
-
     document.getElementById('spotlightInquiryBtn')?.addEventListener('click', () => {
       const dept = DEPARTMENTS[activeDeptKey] || DEPARTMENTS.web;
       openWhatsAppOrder({
@@ -371,164 +343,22 @@
       });
     });
 
-    const directOrderForm = document.getElementById('directOrderForm');
-    directOrderForm?.addEventListener('submit', (e) => {
+    document.getElementById('directOrderForm')?.addEventListener('submit', (e) => {
       e.preventDefault();
       const service = document.getElementById('orderServiceSelect')?.value || 'ATHAR WEB';
       const clientName = document.getElementById('orderClientName')?.value.trim() || '';
       const notes = document.getElementById('orderNotes')?.value.trim() || '';
-
       if (!clientName || !notes) {
         showToast('يرجى إدخال الاسم وتفاصيل المشروع أولاً.');
         return;
       }
-
       openWhatsAppOrder({ service, clientName, notes });
     });
 
-    const fillGymOrderPreset = () => {
-      setActiveDepartment('web', false);
-      const orderSelect = document.getElementById('orderServiceSelect');
-      const notesInput = document.getElementById('orderNotes');
-      if (orderSelect) {
-        orderSelect.value = 'ATHAR WEB — تصميم وتطوير المواقع الإلكترونية';
-      }
-      if (notesInput) {
-        notesInput.value = `عايز موقع جيم شبيه بعينة Grove street 69 (${GYM_SAMPLE_URL})`;
-      }
-      document.getElementById('order-section')?.scrollIntoView({ behavior: 'smooth' });
-      showToast('تم تعبئة نموذج الطلب بعينة موقع الجيم Grove street 69');
-    };
-
-    document.getElementById('orderGymSampleBtn')?.addEventListener('click', fillGymOrderPreset);
-    document.getElementById('quickGymOrderBarBtn')?.addEventListener('click', fillGymOrderPreset);
-
-    document.getElementById('toggleGymIframeBtn')?.addEventListener('click', () => {
-      const wrapper = document.getElementById('gymIframeWrapper');
-      if (!wrapper) return;
-      wrapper.classList.toggle('hidden');
-    });
-
-    document.querySelectorAll('.quick-order-trigger').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        const presetService = btn.getAttribute('data-order-preset') || 'ATHAR WEB';
-        const presetNotes = btn.getAttribute('data-service-preset') || 'طلب خدمة رقمية';
-        const orderSelect = document.getElementById('orderServiceSelect');
-        const notesInput = document.getElementById('orderNotes');
-        if (orderSelect) orderSelect.value = presetService;
-        if (notesInput) notesInput.value = presetNotes;
-        document.getElementById('order-section')?.scrollIntoView({ behavior: 'smooth' });
-        showToast('تم تحديد الخدمة في نموذج الطلب الفوري');
-      });
-    });
-
     const galleryModal = document.getElementById('galleryModal');
-    const galleryModalTitle = document.getElementById('galleryModalTitle');
-    const galleryModalCaption = document.getElementById('galleryModalCaption');
-    const galleryModalExternalLink = document.getElementById('galleryModalExternalLink');
-
-    document.querySelectorAll('.gallery-preview-btn').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        const title = btn.getAttribute('data-gallery-title') || 'معاينة أثر';
-        const caption = btn.getAttribute('data-gallery-caption') || '';
-        const link = btn.getAttribute('data-gallery-link') || GYM_SAMPLE_URL;
-        if (galleryModalTitle) galleryModalTitle.textContent = title;
-        if (galleryModalCaption) galleryModalCaption.textContent = caption;
-        if (galleryModalExternalLink) galleryModalExternalLink.href = link || GYM_SAMPLE_URL;
-        openModal(galleryModal);
-      });
-    });
-
-    document.getElementById('closeGalleryBtn')?.addEventListener('click', () => closeModal(galleryModal));
-    galleryModal?.addEventListener('click', (e) => {
-      if (e.target === galleryModal) closeModal(galleryModal);
-    });
-
-    document.getElementById('galleryModalOrderBtn')?.addEventListener('click', () => {
-      const title = galleryModalTitle?.textContent || 'ATHAR WEB';
-      closeModal(galleryModal);
-      openWhatsAppOrder({
-        service: 'ATHAR WEB — تصميم وتطوير المواقع الإلكترونية',
-        clientName: 'عميل من معرض الصور',
-        notes: `مهتم بخدمة مماثلة لـ: ${title} (${GYM_SAMPLE_URL})`,
-      });
-    });
-
-    const showreelModal = document.getElementById('showreelModal');
-    document.getElementById('openShowreelBtn')?.addEventListener('click', () => openModal(showreelModal));
-    document.getElementById('closeShowreelBtn')?.addEventListener('click', () => closeModal(showreelModal));
-    document.getElementById('closeShowreelSecondaryBtn')?.addEventListener('click', () => closeModal(showreelModal));
-    document.getElementById('showreelStartBtn')?.addEventListener('click', () => closeModal(showreelModal));
-    showreelModal?.addEventListener('click', (e) => {
-      if (e.target === showreelModal) closeModal(showreelModal);
-    });
-
-    const searchModal = document.getElementById('searchModal');
-    const searchInput = document.getElementById('searchInput');
-    document.getElementById('openSearchBtn')?.addEventListener('click', () => {
-      openModal(searchModal);
-      renderSearchResults('');
-      setTimeout(() => searchInput?.focus(), 40);
-    });
-    document.getElementById('closeSearchBtn')?.addEventListener('click', () => closeModal(searchModal));
-    searchModal?.addEventListener('click', (e) => {
-      if (e.target === searchModal) closeModal(searchModal);
-    });
-    searchInput?.addEventListener('input', (e) => {
-      renderSearchResults(e.target.value);
-    });
-
-    const legalModal = document.getElementById('legalModal');
-    const legalTitle = document.getElementById('legalTitle');
-    const legalBody = document.getElementById('legalBody');
-    document.querySelectorAll('.legal-trigger').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        const key = btn.getAttribute('data-legal');
-        const info = LEGAL_CONTENT[key];
-        if (!info || !legalTitle || !legalBody) return;
-        legalTitle.textContent = info.title;
-        legalBody.innerHTML = info.paragraphs.map((p) => `<p>${p}</p>`).join('');
-        openModal(legalModal);
-      });
-    });
-    document.getElementById('closeLegalBtn')?.addEventListener('click', () => closeModal(legalModal));
-    legalModal?.addEventListener('click', (e) => {
-      if (e.target === legalModal) closeModal(legalModal);
-    });
-
-    const addReviewForm = document.getElementById('addReviewForm');
-    const reviewsList = document.getElementById('reviewsList');
-    addReviewForm?.addEventListener('submit', (e) => {
-      e.preventDefault();
-      const name = document.getElementById('reviewerName')?.value.trim() || '';
-      const service = document.getElementById('reviewerService')?.value || 'ATHAR WEB';
-      const rating = document.getElementById('reviewerRating')?.value || '5.0';
-      const comment = document.getElementById('reviewerComment')?.value.trim() || '';
-
-      if (!name || !comment || !reviewsList) return;
-
-      const card = document.createElement('article');
-      card.className = 'dept-card rounded-2xl p-5';
-      card.innerHTML = `
-        <div class="flex items-center justify-between gap-2">
-          <div class="theme-surface-text font-arabic text-sm font-extrabold text-white">${name.replace(/</g, '&lt;')}</div>
-          <span class="text-xs font-bold text-amber-400">★★★★★ ${rating}</span>
-        </div>
-        <div class="theme-muted-text mt-0.5 text-[11px] font-semibold text-purple-300">${service} • تقييم جديد</div>
-        <p class="theme-sub-text mt-2.5 font-arabic text-xs leading-relaxed text-purple-100/85">${comment.replace(/</g, '&lt;')}</p>
-      `;
-      reviewsList.prepend(card);
-      addReviewForm.reset();
-      showToast('تم نشر تقييمك بنجاح في قسم آراء العملاء!');
-    });
-
-    document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape') {
-        closeModal(showreelModal);
-        closeModal(searchModal);
-        closeModal(galleryModal);
-        closeModal(legalModal);
-      }
+    document.getElementById('closeGalleryBtn')?.addEventListener('click', () => {
+      galleryModal?.classList.add('hidden');
+      galleryModal?.classList.remove('flex');
     });
   }
 
@@ -536,5 +366,6 @@
     initTheme();
     bindEvents();
     setActiveDepartment('web', false);
+    renderAllSamples('all');
   });
 })();
