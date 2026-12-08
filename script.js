@@ -1,6 +1,10 @@
 (function () {
   const WHATSAPP_NUMBER = '201106257996';
   const GYM_SAMPLE_URL = 'https://samera798.github.io/grove-street-67/';
+  const MENU_SAMPLE_URL = 'https://samera798.github.io/ather-menu/';
+  const QUIZ_SAMPLE_URL = 'https://samera798.github.io/ather-play-quiz/';
+  const AI_BOT_SAMPLE_URL = 'https://samera798.github.io/ather-ai-bot/';
+  const MARKET_SAMPLE_URL = 'https://samera798.github.io/ather-market/';
   const THEME_STORAGE_KEY = 'atharThemeMode';
 
   const DEPARTMENTS = {
@@ -10,44 +14,49 @@
       arTitle: 'التصميم الجرافيكي والإعلانات',
       screenHeadline: 'Visuals that <span class="text-purple-300">command attention</span>',
       screenCaption: 'ATHAR DESIGN — تصميم جرافيكي وهويات بصرية وإعلانات رقمية',
-      desc: 'تصميم هويات بصرية، بوسترات إعلانية، ومحتوى بصري احترافي يبرز شخصية مشروعك في الثيم الفاتح والداكن.',
-      keywords: ['design', 'تصميم', 'جرافيك', 'إعلانات', 'هوية', 'brand'],
+      desc: 'تصميم هويات بصرية، بوسترات إعلانية (مثل بوستر البيتزا)، ومحتوى بصري احترافي يبرز شخصية مشروعك في الثيم الفاتح والداكن.',
+      sampleUrl: '',
+      keywords: ['design', 'تصميم', 'جرافيك', 'إعلانات', 'هوية', 'brand', 'بيتزا'],
     },
     play: {
       key: 'play',
       enTitle: 'ATHAR PLAY',
       arTitle: 'تصميم الألعاب والتجارب التفاعلية',
       screenHeadline: 'Playful worlds <span class="text-purple-300">built to engage</span>',
-      screenCaption: 'ATHAR PLAY — تصميم الألعاب والتجارب التفاعلية الترفيهية',
-      desc: 'ابتكار ألعاب وتجارب تفاعلية ممتعة وسريعة الاستجابة تزيد من ارتباط الجمهور بعلامتك التجارية.',
-      keywords: ['play', 'ألعاب', 'تفاعلية', 'games', 'interactive'],
+      screenCaption: `ATHAR PLAY — تحدي أثر السريع (${QUIZ_SAMPLE_URL})`,
+      desc: `ابتكار ألعاب وتجارب تفاعلية ممتعة وسريعة الاستجابة مثل لعبة تحدي أثر السريع (${QUIZ_SAMPLE_URL}).`,
+      sampleUrl: QUIZ_SAMPLE_URL,
+      keywords: ['play', 'ألعاب', 'تفاعلية', 'games', 'interactive', 'quiz', 'تحدي'],
     },
     ai: {
       key: 'ai',
       enTitle: 'ATHAR AI',
       arTitle: 'المساعدون الأذكياء وحلول الذكاء الاصطناعي',
       screenHeadline: 'Intelligence that <span class="text-purple-300">scales with you</span>',
-      screenCaption: 'ATHAR AI — مساعدون أذكياء وحلول الذكاء الاصطناعي والأتمتة',
-      desc: 'تطوير مساعدين أذكياء وأنظمة أتمتة ذكية لتسهيل التواصل والرد الفوري وتنظيم سير العمل.',
-      keywords: ['ai', 'ذكاء اصطناعي', 'مساعدون', 'بوت', 'automation'],
+      screenCaption: `ATHAR AI — مساعد أثر الذكي (${AI_BOT_SAMPLE_URL}) وترميم الصور`,
+      desc: `تطوير مساعدين أذكياء عبر شات تفاعلي مفتوح (${AI_BOT_SAMPLE_URL}) وخدمات ترميم وتحسين الصور القديمة بالذكاء الاصطناعي.`,
+      sampleUrl: AI_BOT_SAMPLE_URL,
+      keywords: ['ai', 'ذكاء اصطناعي', 'مساعدون', 'بوت', 'شات', 'ترميم', 'automation'],
     },
     market: {
       key: 'market',
       enTitle: 'ATHAR MARKET',
       arTitle: 'المتجر والمنتجات الرقمية',
       screenHeadline: 'Digital assets <span class="text-purple-300">ready to launch</span>',
-      screenCaption: 'ATHAR MARKET — المتجر والمنتجات والحلول الرقمية الجاهزة',
-      desc: 'توفير منتجات وقوالب وحلول رقمية جاهزة تساعدك على إطلاق مشروعك بسرعة وجودة عالية.',
+      screenCaption: `ATHAR MARKET — المتجر والمنتجات الرقمية (${MARKET_SAMPLE_URL})`,
+      desc: `توفير منتجات وقوالب وحلول رقمية جاهزة عبر متجر أثر الرقمي (${MARKET_SAMPLE_URL}) لإطلاق مشروعك بسرعة.`,
+      sampleUrl: MARKET_SAMPLE_URL,
       keywords: ['market', 'متجر', 'منتجات رقمية', 'store', 'digital products'],
     },
     web: {
       key: 'web',
       enTitle: 'ATHAR WEB',
-      arTitle: 'تصميم وتطوير المواقع الإلكترونية',
+      arTitle: 'تصميم وتطوير المواقع الإلكترونية ومنيو QR',
       screenHeadline: 'Digital that <span class="text-purple-300">moves deeper</span>',
-      screenCaption: 'ATHAR WEB — تصميم وتطوير المواقع الإلكترونية (عينة الجيم Grove street 69)',
-      desc: 'تصميم وتطوير مواقع إلكترونية عصرية متجاوبة مثل عينة موقع الجيم Grove street 69 (https://samera798.github.io/grove-street-67/).',
-      keywords: ['web', 'مواقع', 'برمجة', 'جيم', 'gym', 'grove street 69', 'website'],
+      screenCaption: `ATHAR WEB — موقع الجيم Grove street 69 ومنيو QR (${MENU_SAMPLE_URL})`,
+      desc: `تصميم وتطوير مواقع إلكترونية مثل موقع الجيم Grove street 69 (${GYM_SAMPLE_URL}) ومنيو QR التفاعلي (${MENU_SAMPLE_URL}).`,
+      sampleUrl: GYM_SAMPLE_URL,
+      keywords: ['web', 'مواقع', 'برمجة', 'جيم', 'gym', 'grove street 69', 'منيو', 'qr', 'menu', 'website'],
     },
   };
 
@@ -63,7 +72,7 @@
       title: 'شروط الخدمة — ATHAR (أثر)',
       paragraphs: [
         'يبدأ تنفيذ أي مشروع بعد الاتفاق الواضح على النطاق والمدة والتسليمات عبر التواصل المباشر.',
-        'تُعد عينة موقع الجيم Grove street 69 (https://samera798.github.io/grove-street-67/) نموذجاً توضيحياً لخدمة تطوير الويب.',
+        `تُعد العينات المنشورة مثل موقع الجيم Grove street 69 (${GYM_SAMPLE_URL}) ومنيو QR (${MENU_SAMPLE_URL}) ولعبة تحدي أثر (${QUIZ_SAMPLE_URL}) وشات ATHAR AI (${AI_BOT_SAMPLE_URL}) ومتجر ATHAR MARKET (${MARKET_SAMPLE_URL}) نماذج توضيحية لأعمالنا.`,
       ],
     },
     faq: {
@@ -244,6 +253,38 @@
         action: () => {
           closeModal(document.getElementById('searchModal'));
           document.getElementById('gallery')?.scrollIntoView({ behavior: 'smooth' });
+        },
+      },
+      {
+        title: 'أثر كافيه — منيو QR تفاعلي (ATHAR WEB)',
+        subtitle: MENU_SAMPLE_URL,
+        action: () => {
+          closeModal(document.getElementById('searchModal'));
+          window.open(MENU_SAMPLE_URL, '_blank', 'noopener,noreferrer');
+        },
+      },
+      {
+        title: 'تحدي أثر السريع — لعبة تفاعلية (ATHAR PLAY)',
+        subtitle: QUIZ_SAMPLE_URL,
+        action: () => {
+          closeModal(document.getElementById('searchModal'));
+          window.open(QUIZ_SAMPLE_URL, '_blank', 'noopener,noreferrer');
+        },
+      },
+      {
+        title: 'مساعد أثر الذكي — شات تفاعلي (ATHAR AI)',
+        subtitle: AI_BOT_SAMPLE_URL,
+        action: () => {
+          closeModal(document.getElementById('searchModal'));
+          window.open(AI_BOT_SAMPLE_URL, '_blank', 'noopener,noreferrer');
+        },
+      },
+      {
+        title: 'متجر أثر الرقمي — منتجات رقمية (ATHAR MARKET)',
+        subtitle: MARKET_SAMPLE_URL,
+        action: () => {
+          closeModal(document.getElementById('searchModal'));
+          window.open(MARKET_SAMPLE_URL, '_blank', 'noopener,noreferrer');
         },
       },
     ];
